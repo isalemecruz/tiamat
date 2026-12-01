@@ -431,7 +431,7 @@ Também poderia ser explorado o ajuste do <strong>limiar de decisão</strong> ou
 <h2>📎 Repositório</h2>
 
 <p align="center">
-    <a href="https://github.com/isalemecruz/NOME_DO_REPOSITORIO">
+    <a href="https://github.com/isalemecruz/tiamat">
         <strong>🔗 Acessar o repositório no GitHub</strong>
     </a>
 </p>
